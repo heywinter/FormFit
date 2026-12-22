@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Whitelist of vetted YouTube fitness channels for FormFit deterministic indexing.",
+  "channels": [
+    {
+      "channel_id": "UCpisV9dF1sA_n3mC6W9M3aA",
+      "name": "Caroline Girvan",
+      "handle": "@CarolineGirvan",
+      "credibility_tier": "A+",
+      "credibility_score": 0.98,
+      "default_coaching_style": "timer_minimal",
+      "specialties": ["strength", "full_body", "core"],
+      "notes": "Structured interval strength sessions, minimal chatter, precise on-screen timers and previews."
+    },
+    {
+      "channel_id": "UCiP6wD_tYlYLYh3agzbByWQ",
+      "name": "FitnessBlender",
+      "handle": "@FitnessBlender",
+      "credibility_tier": "A+",
+      "credibility_score": 0.97,
+      "default_coaching_style": "guided_form",
+      "specialties": ["strength", "cardio", "core", "full_body", "mobility"],
+      "notes": "Evidence-based programming with calm, zero-hype coaching and accurate difficulty ratings."
+    },
+    {
+      "channel_id": "UCeJFgNKYpoZbS0W75J1bS7A",
+      "name": "Hybrid Calisthenics",
+      "handle": "@HybridCalisthenics",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "default_coaching_style": "guided_form",
+      "specialties": ["strength", "mobility", "core"],
+      "notes": "Accessible bodyweight progressions with joint-friendly regressions and clear form cues."
+    },
+    {
+      "channel_id": "UCzH1h5W3b1z6oV0T2j5cY6A",
+      "name": "Juice & Toya",
+      "handle": "@JuiceandToya",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "default_coaching_style": "timer_minimal",
+      "specialties": ["cardio", "full_body", "strength"],
+      "notes": "High active-ratio follow-along workouts featuring built-in low-impact modifier on screen."
+    },
+    {
+      "channel_id": "UCFKE7WVJfvaHW5q283SxchA",
+      "name": "Yoga With Adriene",
+      "handle": "@yogawithadriene",
+      "credibility_tier": "A+",
+      "credibility_score": 0.96,
+      "default_coaching_style": "guided_form",
+      "specialties": ["mobility", "core"],
+      "notes": "Clear breath and alignment cues, widely vetted for joint-friendly restorative sessions."
+    },
+    {
+      "channel_id": "UCsT_9F6Y3wQ9E2Y1oM2wP6A",
+      "name": "Heather Robertson",
+      "handle": "@HeatherRobertsoncom",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "default_coaching_style": "timer_minimal",
+      "specialties": ["strength", "cardio", "full_body", "core"],
+      "notes": "No-talking interval workouts with crisp countdown beeps and clean next-exercise previews."
+    },
+    {
+      "channel_id": "UCEbbyUS34aH5d2s7t0M3j6Q",
+      "name": "Move With Nicole",
+      "handle": "@MoveWithNicole",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "default_coaching_style": "guided_form",
+      "specialties": ["core", "mobility", "strength"],
+      "notes": "Pilates-inspired controlled tempo sessions with calm cueing and mat-only focus."
+    },
+    {
+      "channel_id": "UCv9P5rG7pL1t9n2K8d3xH2Q",
+      "name": "Growingannanas",
+      "handle": "@growingannanas",
+      "credibility_tier": "B+",
+      "credibility_score": 0.87,
+      "default_coaching_style": "timer_minimal",
+      "specialties": ["cardio", "full_body", "core"],
+      "notes": "Timer-driven HIIT and dumbbell sessions. Often high-impact; strict plyo filtering required."
+    },
+    {
+      "channel_id": "UCkD3X8pW2mQ4v7R1n9T5b2A",
+      "name": "Sydney Cummings Houdyshell",
+      "handle": "@SydneyCummings",
+      "credibility_tier": "A",
+      "credibility_score": 0.92,
+      "default_coaching_style": "guided_form",
+      "specialties": ["strength", "cardio", "full_body"],
+      "notes": "Real-time coached strength blocks with consistent work/rest structure and form coaching."
+    },
+    {
+      "channel_id": "UCw8sH2nP5dY7k1M9j4B3v6Q",
+      "name": "Tom Merrick",
+      "handle": "@BodyweightWarrior",
+      "credibility_tier": "A",
+      "credibility_score": 0.95,
+      "default_coaching_style": "guided_form",
+      "specialties": ["mobility", "strength"],
+      "notes": "Follow-along mobility and flexibility routines with anatomical cues and zero fluff."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FormFit",
+  "short_name": "FormFit",
+  "description": "Deterministic, zero-AI YouTube workout finder presenting only the Top 3 best-matched sessions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F3EE",
+  "theme_color": "#1E2A24",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   FormFit — Material Design 3 Tonal Color System
+   Monochrome + Warm Stone (Light) / Obsidian + Soft Sage (Dark)
+   Zero default Material purple, zero SaaS blue, zero heavy drop shadows.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* Raw Light Mode values (Warm Stone + Deep Forest Charcoal) */
+  --ff-surface-light: #F5F3EE;
+  --ff-surface-dim-light: #E8E4DB;
+  --ff-surface-lowest-light: #FCFBF8;
+  --ff-surface-low-light: #EFECE5;
+  --ff-surface-container-light: #E8E4DC;
+  --ff-surface-high-light: #E0DBD1;
+  --ff-surface-highest-light: #D7D1C5;
+  --ff-on-surface-light: #1A1C18;
+  --ff-on-surface-variant-light: #4A4D45;
+  --ff-outline-light: #6B6E65;
+  --ff-outline-variant-light: #C6C2B7;
+  --ff-primary-light: #1E2C25;
+  --ff-on-primary-light: #F4F7F3;
+  --ff-primary-container-light: #D3DFD5;
+  --ff-on-primary-container-light: #112018;
+  --ff-secondary-container-light: #E1DED4;
+  --ff-on-secondary-container-light: #2B2D27;
+  --ff-tertiary-light: #3D5245;
+  --ff-tertiary-container-light: #DCE7DE;
+  --ff-on-tertiary-container-light: #17271D;
+  --ff-error-light: #8C3B32;
+  --ff-error-container-light: #F3DFDC;
+  --ff-on-error-container-light: #3E1410;
+  --ff-inverse-surface-light: #2E312C;
+  --ff-inverse-on-surface-light: #F2F0EA;
+  --ff-inverse-primary-light: #B8CEBC;
+  --ff-scrim-soft-light: rgba(20, 24, 21, 0.14);
+  --ff-scrim-subtle-light: rgba(20, 24, 21, 0.06);
+  --ff-backdrop-light: rgba(24, 26, 22, 0.36);
+
+  /* Raw Dark Mode values (Obsidian + Warm Alabaster / Soft Sage) */
+  --ff-surface-dark: #111210;
+  --ff-surface-dim-dark: #0D0E0C;
+  --ff-surface-lowest-dark: #0A0B09;
+  --ff-surface-low-dark: #181A17;
+  --ff-surface-container-dark: #1E211D;
+  --ff-surface-high-dark: #262A25;
+  --ff-surface-highest-dark: #30352F;
+  --ff-on-surface-dark: #E8E6E0;
+  --ff-on-surface-variant-dark: #B5B4AB;
+  --ff-outline-dark: #88897F;
+  --ff-outline-variant-dark: #373B35;
+  --ff-primary-dark: #D5E2D4;
+  --ff-on-primary-dark: #132119;
+  --ff-primary-container-dark: #26382E;
+  --ff-on-primary-container-dark: #DCE8DB;
+  --ff-secondary-container-dark: #292C27;
+  --ff-on-secondary-container-dark: #DCDAD2;
+  --ff-tertiary-dark: #A5BCAA;
+  --ff-tertiary-container-dark: #24332A;
+  --ff-on-tertiary-container-dark: #CFE0D2;
+  --ff-error-dark: #E0948A;
+  --ff-error-container-dark: #4A231E;
+  --ff-on-error-container-dark: #F7DCD8;
+  --ff-inverse-surface-dark: #E4E2DC;
+  --ff-inverse-on-surface-dark: #1B1D19;
+  --ff-inverse-primary-dark: #2A3F34;
+  --ff-scrim-soft-dark: rgba(0, 0, 0, 0.42);
+  --ff-scrim-subtle-dark: rgba(0, 0, 0, 0.24);
+  --ff-backdrop-dark: rgba(5, 6, 5, 0.62);
+
+  /* Fallback defaults (Light) */
+  --md-sys-color-surface: var(--ff-surface-light);
+  --md-sys-color-surface-dim: var(--ff-surface-dim-light);
+  --md-sys-color-surface-container-lowest: var(--ff-surface-lowest-light);
+  --md-sys-color-surface-container-low: var(--ff-surface-low-light);
+  --md-sys-color-surface-container: var(--ff-surface-container-light);
+  --md-sys-color-surface-container-high: var(--ff-surface-high-light);
+  --md-sys-color-surface-container-highest: var(--ff-surface-highest-light);
+  --md-sys-color-on-surface: var(--ff-on-surface-light);
+  --md-sys-color-on-surface-variant: var(--ff-on-surface-variant-light);
+  --md-sys-color-outline: var(--ff-outline-light);
+  --md-sys-color-outline-variant: var(--ff-outline-variant-light);
+  --md-sys-color-primary: var(--ff-primary-light);
+  --md-sys-color-on-primary: var(--ff-on-primary-light);
+  --md-sys-color-primary-container: var(--ff-primary-container-light);
+  --md-sys-color-on-primary-container: var(--ff-on-primary-container-light);
+  --md-sys-color-secondary-container: var(--ff-secondary-container-light);
+  --md-sys-color-on-secondary-container: var(--ff-on-secondary-container-light);
+  --md-sys-color-tertiary: var(--ff-tertiary-light);
+  --md-sys-color-tertiary-container: var(--ff-tertiary-container-light);
+  --md-sys-color-on-tertiary-container: var(--ff-on-tertiary-container-light);
+  --md-sys-color-error: var(--ff-error-light);
+  --md-sys-color-error-container: var(--ff-error-container-light);
+  --md-sys-color-on-error-container: var(--ff-on-error-container-light);
+  --md-sys-color-inverse-surface: var(--ff-inverse-surface-light);
+  --md-sys-color-inverse-on-surface: var(--ff-inverse-on-surface-light);
+  --md-sys-color-inverse-primary: var(--ff-inverse-primary-light);
+  --md-sys-color-scrim-soft: var(--ff-scrim-soft-light);
+  --md-sys-color-scrim-subtle: var(--ff-scrim-subtle-light);
+  --md-sys-color-backdrop: var(--ff-backdrop-light);
+
+  /* Fallback for browsers without light-dark() */
+  @media (prefers-color-scheme: dark) {
+    --md-sys-color-surface: var(--ff-surface-dark);
+    --md-sys-color-surface-dim: var(--ff-surface-dim-dark);
+    --md-sys-color-surface-container-lowest: var(--ff-surface-lowest-dark);
+    --md-sys-color-surface-container-low: var(--ff-surface-low-dark);
+    --md-sys-color-surface-container: var(--ff-surface-container-dark);
+    --md-sys-color-surface-container-high: var(--ff-surface-high-dark);
+    --md-sys-color-surface-container-highest: var(--ff-surface-highest-dark);
+    --md-sys-color-on-surface: var(--ff-on-surface-dark);
+    --md-sys-color-on-surface-variant: var(--ff-on-surface-variant-dark);
+    --md-sys-color-outline: var(--ff-outline-dark);
+    --md-sys-color-outline-variant: var(--ff-outline-variant-dark);
+    --md-sys-color-primary: var(--ff-primary-dark);
+    --md-sys-color-on-primary: var(--ff-on-primary-dark);
+    --md-sys-color-primary-container: var(--ff-primary-container-dark);
+    --md-sys-color-on-primary-container: var(--ff-on-primary-container-dark);
+    --md-sys-color-secondary-container: var(--ff-secondary-container-dark);
+    --md-sys-color-on-secondary-container: var(--ff-on-secondary-container-dark);
+    --md-sys-color-tertiary: var(--ff-tertiary-dark);
+    --md-sys-color-tertiary-container: var(--ff-tertiary-container-dark);
+    --md-sys-color-on-tertiary-container: var(--ff-on-tertiary-container-dark);
+    --md-sys-color-error: var(--ff-error-dark);
+    --md-sys-color-error-container: var(--ff-error-container-dark);
+    --md-sys-color-on-error-container: var(--ff-on-error-container-dark);
+    --md-sys-color-inverse-surface: var(--ff-inverse-surface-dark);
+    --md-sys-color-inverse-on-surface: var(--ff-inverse-on-surface-dark);
+    --md-sys-color-inverse-primary: var(--ff-inverse-primary-dark);
+    --md-sys-color-scrim-soft: var(--ff-scrim-soft-dark);
+    --md-sys-color-scrim-subtle: var(--ff-scrim-subtle-dark);
+    --md-sys-color-backdrop: var(--ff-backdrop-dark);
+  }
+
+  /* Modern Web Guidance: automatic reactive light-dark() tokens */
+  @supports (color: light-dark(white, black)) {
+    --md-sys-color-surface: light-dark(var(--ff-surface-light), var(--ff-surface-dark));
+    --md-sys-color-surface-dim: light-dark(var(--ff-surface-dim-light), var(--ff-surface-dim-dark));
+    --md-sys-color-surface-container-lowest: light-dark(var(--ff-surface-lowest-light), var(--ff-surface-lowest-dark));
+    --md-sys-color-surface-container-low: light-dark(var(--ff-surface-low-light), var(--ff-surface-low-dark));
+    --md-sys-color-surface-container: light-dark(var(--ff-surface-container-light), var(--ff-surface-container-dark));
+    --md-sys-color-surface-container-high: light-dark(var(--ff-surface-high-light), var(--ff-surface-high-dark));
+    --md-sys-color-surface-container-highest: light-dark(var(--ff-surface-highest-light), var(--ff-surface-highest-dark));
+    --md-sys-color-on-surface: light-dark(var(--ff-on-surface-light), var(--ff-on-surface-dark));
+    --md-sys-color-on-surface-variant: light-dark(var(--ff-on-surface-variant-light), var(--ff-on-surface-variant-dark));
+    --md-sys-color-outline: light-dark(var(--ff-outline-light), var(--ff-outline-dark));
+    --md-sys-color-outline-variant: light-dark(var(--ff-outline-variant-light), var(--ff-outline-variant-dark));
+    --md-sys-color-primary: light-dark(var(--ff-primary-light), var(--ff-primary-dark));
+    --md-sys-color-on-primary: light-dark(var(--ff-on-primary-light), var(--ff-on-primary-dark));
+    --md-sys-color-primary-container: light-dark(var(--ff-primary-container-light), var(--ff-primary-container-dark));
+    --md-sys-color-on-primary-container: light-dark(var(--ff-on-primary-container-light), var(--ff-on-primary-container-dark));
+    --md-sys-color-secondary-container: light-dark(var(--ff-secondary-container-light), var(--ff-secondary-container-dark));
+    --md-sys-color-on-secondary-container: light-dark(var(--ff-on-secondary-container-light), var(--ff-on-secondary-container-dark));
+    --md-sys-color-tertiary: light-dark(var(--ff-tertiary-light), var(--ff-tertiary-dark));
+    --md-sys-color-tertiary-container: light-dark(var(--ff-tertiary-container-light), var(--ff-tertiary-container-dark));
+    --md-sys-color-on-tertiary-container: light-dark(var(--ff-on-tertiary-container-light), var(--ff-on-tertiary-container-dark));
+    --md-sys-color-error: light-dark(var(--ff-error-light), var(--ff-error-dark));
+    --md-sys-color-error-container: light-dark(var(--ff-error-container-light), var(--ff-error-container-dark));
+    --md-sys-color-on-error-container: light-dark(var(--ff-on-error-container-light), var(--ff-on-error-container-dark));
+    --md-sys-color-inverse-surface: light-dark(var(--ff-inverse-surface-light), var(--ff-inverse-surface-dark));
+    --md-sys-color-inverse-on-surface: light-dark(var(--ff-inverse-on-surface-light), var(--ff-inverse-on-surface-dark));
+    --md-sys-color-inverse-primary: light-dark(var(--ff-inverse-primary-light), var(--ff-inverse-primary-dark));
+    --md-sys-color-scrim-soft: light-dark(var(--ff-scrim-soft-light), var(--ff-scrim-soft-dark));
+    --md-sys-color-scrim-subtle: light-dark(var(--ff-scrim-subtle-light), var(--ff-scrim-subtle-dark));
+    --md-sys-color-backdrop: light-dark(var(--ff-backdrop-light), var(--ff-backdrop-dark));
+  }
+
+  /* Sync CSS color-scheme property with <meta name="color-scheme"> override */
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  /* Native form & scrollbar adaptation */
+  accent-color: var(--md-sys-color-primary);
+  scrollbar-color: var(--md-sys-color-outline-variant) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--md-sys-color-outline-variant);
+    border-radius: 9999px;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    transition: background-color 220ms cubic-bezier(0.2, 0, 0, 1), color 220ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Accessible crisp focus ring using high-contrast outline token */
+  :focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Native <dialog> bottom sheet styling per Modern Web Guidance */
+dialog.ff-sheet {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100dvh;
+  width: 100vw;
+  height: 100dvh;
+  color: var(--md-sys-color-on-surface);
+}
+
+dialog.ff-sheet[open] {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+dialog.ff-sheet:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.ff-sheet::backdrop {
+  background: var(--md-sys-color-backdrop);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Subtle dot-free tabular numbers utility */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area padding helper for mobile/Capacitor */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Forced colors mode support */
+@media (forced-colors: active) {
+  .ff-chip-selected {
+    border: 2px solid Highlight;
+  }
+}

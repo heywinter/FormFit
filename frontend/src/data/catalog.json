@@ -1,0 +1,6110 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-20T08:00:00Z",
+  "source": "curated_seed_v1",
+  "workouts": [
+    {
+      "id": "ff_001",
+      "youtube_id": "g_tea8ZNk5A",
+      "title": "20 Min Dumbbell Posterior Chain & Glute Strength",
+      "channel_id": "UCpisV9dF1sA_n3mC6W9M3aA",
+      "channel_name": "Caroline Girvan",
+      "credibility_tier": "A+",
+      "credibility_score": 0.98,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 32,
+      "active_ratio": 0.96,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.058,
+      "comment_lexicon_score": 0.94,
+      "intensity_accuracy_pct": 96,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Timer Prep"
+        },
+        {
+          "time_sec": 32,
+          "label": "Romanian Deadlift"
+        },
+        {
+          "time_sec": 132,
+          "label": "Staggered Stance RDL"
+        },
+        {
+          "time_sec": 252,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 372,
+          "label": "Weighted Glute Bridge"
+        },
+        {
+          "time_sec": 492,
+          "label": "Single-Leg Glute Bridge"
+        },
+        {
+          "time_sec": 612,
+          "label": "Hamstring Walkout"
+        },
+        {
+          "time_sec": 732,
+          "label": "Good Morning"
+        },
+        {
+          "time_sec": 852,
+          "label": "Frog Pump"
+        },
+        {
+          "time_sec": 972,
+          "label": "Hip Thrust"
+        },
+        {
+          "time_sec": 1110,
+          "label": "Cool Down Stretch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Romanian Deadlift",
+          "time_sec": 32,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Staggered Stance RDL",
+          "time_sec": 132,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 252,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 372,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hamstring Walkout",
+          "time_sec": 612,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hip Thrust",
+          "time_sec": 972,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero lunges or plyometrics across 11 chapters",
+        "45s work / 15s rest with crisp countdown",
+        "96% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_002",
+      "youtube_id": "UItWltVZZmE",
+      "title": "20 Min Standing Upper Body Dumbbell Strength",
+      "channel_id": "UCiP6wD_tYlYLYh3agzbByWQ",
+      "channel_name": "FitnessBlender",
+      "credibility_tier": "A+",
+      "credibility_score": 0.97,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 28,
+      "active_ratio": 0.94,
+      "goals": [
+        "strength"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.052,
+      "comment_lexicon_score": 0.92,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Quick Intro"
+        },
+        {
+          "time_sec": 28,
+          "label": "Overhead Press"
+        },
+        {
+          "time_sec": 128,
+          "label": "Bent-Over Row"
+        },
+        {
+          "time_sec": 228,
+          "label": "Lateral Raise"
+        },
+        {
+          "time_sec": 328,
+          "label": "Hammer Curl"
+        },
+        {
+          "time_sec": 448,
+          "label": "Tricep Extension"
+        },
+        {
+          "time_sec": 568,
+          "label": "Arnold Press"
+        },
+        {
+          "time_sec": 688,
+          "label": "Rear Delt Fly"
+        },
+        {
+          "time_sec": 808,
+          "label": "Bicep Curl"
+        },
+        {
+          "time_sec": 928,
+          "label": "Dumbbell Shrug"
+        },
+        {
+          "time_sec": 1060,
+          "label": "Shoulder Stretch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Overhead Press",
+          "time_sec": 28,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bent-Over Row",
+          "time_sec": 128,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Lateral Raise",
+          "time_sec": 228,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hammer Curl",
+          "time_sec": 328,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Tricep Extension",
+          "time_sec": 448,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Arnold Press",
+          "time_sec": 568,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "100% standing \u2014 zero floor or wrist load",
+        "Calm alignment cues before each set",
+        "95% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_003",
+      "youtube_id": "MLK6n1a2B3c",
+      "title": "20 Min No-Jump Full Body Dumbbell Circuit",
+      "channel_id": "UCzH1h5W3b1z6oV0T2j5cY6A",
+      "channel_name": "Juice & Toya",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 24,
+      "active_ratio": 0.97,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.054,
+      "comment_lexicon_score": 0.91,
+      "intensity_accuracy_pct": 93,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Start Cue"
+        },
+        {
+          "time_sec": 24,
+          "label": "Romanian Deadlift"
+        },
+        {
+          "time_sec": 124,
+          "label": "Shoulder Press"
+        },
+        {
+          "time_sec": 224,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 324,
+          "label": "Bent-Over Row"
+        },
+        {
+          "time_sec": 424,
+          "label": "Chest Fly"
+        },
+        {
+          "time_sec": 544,
+          "label": "Calf Raise"
+        },
+        {
+          "time_sec": 664,
+          "label": "Front Raise"
+        },
+        {
+          "time_sec": 784,
+          "label": "Bicep Curl"
+        },
+        {
+          "time_sec": 904,
+          "label": "Standing Oblique Crunch"
+        },
+        {
+          "time_sec": 1040,
+          "label": "Cooldown"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Romanian Deadlift",
+          "time_sec": 24,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shoulder Press",
+          "time_sec": 124,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 224,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bent-Over Row",
+          "time_sec": 324,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Calf Raise",
+          "time_sec": 544,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Standing Oblique Crunch",
+          "time_sec": 904,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Highest active ratio in 20m Strength (97%)",
+        "Zero jumping or wrist pressure",
+        "40s work / 20s rest with timer tone"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_004",
+      "youtube_id": "HR9xP2k4L8m",
+      "title": "20 Min No-Talking Upper Body & Core Sculpt",
+      "channel_id": "UCsT_9F6Y3wQ9E2Y1oM2wP6A",
+      "channel_name": "Heather Robertson",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 1260,
+      "duration_min": 21,
+      "start_at_sec": 19,
+      "active_ratio": 0.96,
+      "goals": [
+        "strength",
+        "core"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.049,
+      "comment_lexicon_score": 0.9,
+      "intensity_accuracy_pct": 92,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Silent Start"
+        },
+        {
+          "time_sec": 19,
+          "label": "Floor Press"
+        },
+        {
+          "time_sec": 120,
+          "label": "Dumbbell Pullover"
+        },
+        {
+          "time_sec": 220,
+          "label": "Hammer Curl"
+        },
+        {
+          "time_sec": 320,
+          "label": "Skull Crusher"
+        },
+        {
+          "time_sec": 420,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 540,
+          "label": "Reverse Crunch"
+        },
+        {
+          "time_sec": 660,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 780,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 900,
+          "label": "Heel Tap"
+        },
+        {
+          "time_sec": 1080,
+          "label": "Cool Down"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Floor Press",
+          "time_sec": 19,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dumbbell Pullover",
+          "time_sec": 120,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hammer Curl",
+          "time_sec": 220,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Skull Crusher",
+          "time_sec": 320,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 420,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Plank",
+          "time_sec": 660,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Starts moving at 0:19 with zero chatter",
+        "Forearm plank replaces high-wrist holds",
+        "92% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_005",
+      "youtube_id": "SY3mQ7r9T2v",
+      "title": "20 Min Total Body Strength (No Equipment Needed)",
+      "channel_id": "UCkD3X8pW2mQ4v7R1n9T5b2A",
+      "channel_name": "Sydney Cummings Houdyshell",
+      "credibility_tier": "A",
+      "credibility_score": 0.92,
+      "duration_sec": 1215,
+      "duration_min": 20,
+      "start_at_sec": 48,
+      "active_ratio": 0.89,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "bodyweight",
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.046,
+      "comment_lexicon_score": 0.88,
+      "intensity_accuracy_pct": 91,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": false,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Welcome & Setup"
+        },
+        {
+          "time_sec": 48,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 168,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 288,
+          "label": "Incline Push-Up"
+        },
+        {
+          "time_sec": 408,
+          "label": "Good Morning"
+        },
+        {
+          "time_sec": 528,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 648,
+          "label": "Standing Hip Abduction"
+        },
+        {
+          "time_sec": 768,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 888,
+          "label": "Calf Raise"
+        },
+        {
+          "time_sec": 1008,
+          "label": "Swimmer"
+        },
+        {
+          "time_sec": 1100,
+          "label": "Stretch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Sumo Squat",
+          "time_sec": 48,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 168,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Incline Push-Up",
+          "time_sec": 288,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Plank",
+          "time_sec": 528,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 768,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Knee-friendly & apartment quiet",
+        "Steady coached tempo throughout",
+        "Clear exercise regressions called out"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_006",
+      "youtube_id": "HY1cA4b8N2p",
+      "title": "10 Min Morning Joint Mobility & Spine Wake-Up",
+      "channel_id": "UCeJFgNKYpoZbS0W75J1bS7A",
+      "channel_name": "Hybrid Calisthenics",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 600,
+      "duration_min": 10,
+      "start_at_sec": 22,
+      "active_ratio": 0.94,
+      "goals": [
+        "mobility"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "50s gentle flow / 10s switch",
+      "like_to_view_ratio": 0.061,
+      "comment_lexicon_score": 0.95,
+      "intensity_accuracy_pct": 97,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Breath Check"
+        },
+        {
+          "time_sec": 22,
+          "label": "Neck Roll"
+        },
+        {
+          "time_sec": 82,
+          "label": "Arm Circle"
+        },
+        {
+          "time_sec": 142,
+          "label": "Shoulder CAR"
+        },
+        {
+          "time_sec": 202,
+          "label": "Chest Opener"
+        },
+        {
+          "time_sec": 262,
+          "label": "Standing Forward Fold"
+        },
+        {
+          "time_sec": 322,
+          "label": "Hamstring Sweep"
+        },
+        {
+          "time_sec": 382,
+          "label": "Hip CAR"
+        },
+        {
+          "time_sec": 442,
+          "label": "Ankle Circle"
+        },
+        {
+          "time_sec": 502,
+          "label": "Wrist Mobility"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Neck Roll",
+          "time_sec": 22,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Arm Circle",
+          "time_sec": 82,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shoulder CAR",
+          "time_sec": 142,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Standing Forward Fold",
+          "time_sec": 262,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hip CAR",
+          "time_sec": 382,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Ankle Circle",
+          "time_sec": 502,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "100% standing \u2014 zero knees or wrists on floor",
+        "Calm breath-paced mobility cues",
+        "97% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_007",
+      "youtube_id": "AD2yW6k9P1q",
+      "title": "10 Min Desk Reset & Hip Mobility Flow",
+      "channel_id": "UCFKE7WVJfvaHW5q283SxchA",
+      "channel_name": "Yoga With Adriene",
+      "credibility_tier": "A+",
+      "credibility_score": 0.96,
+      "duration_sec": 660,
+      "duration_min": 11,
+      "start_at_sec": 35,
+      "active_ratio": 0.91,
+      "goals": [
+        "mobility"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "Slow breath-led holds",
+      "like_to_view_ratio": 0.064,
+      "comment_lexicon_score": 0.96,
+      "intensity_accuracy_pct": 98,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Settle In"
+        },
+        {
+          "time_sec": 35,
+          "label": "Supine Twist"
+        },
+        {
+          "time_sec": 125,
+          "label": "Figure Four Stretch"
+        },
+        {
+          "time_sec": 235,
+          "label": "90/90 Hip Switch"
+        },
+        {
+          "time_sec": 345,
+          "label": "Butterfly Stretch"
+        },
+        {
+          "time_sec": 435,
+          "label": "Open Book Stretch"
+        },
+        {
+          "time_sec": 525,
+          "label": "Seated Straddle"
+        },
+        {
+          "time_sec": 595,
+          "label": "Savasana"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Supine Twist",
+          "time_sec": 35,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Figure Four Stretch",
+          "time_sec": 125,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "90/90 Hip Switch",
+          "time_sec": 235,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Butterfly Stretch",
+          "time_sec": 345,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Open Book Stretch",
+          "time_sec": 435,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "No kneeling, no downward dogs, zero wrist load",
+        "Gentle seated and supine transitions",
+        "98% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_008",
+      "youtube_id": "NC3mP8v2K7r",
+      "title": "10 Min Deep Core Pilates Burn (Mat Only)",
+      "channel_id": "UCEbbyUS34aH5d2s7t0M3j6Q",
+      "channel_name": "Move With Nicole",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 600,
+      "duration_min": 10,
+      "start_at_sec": 26,
+      "active_ratio": 0.95,
+      "goals": [
+        "core"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "45s controlled / 15s reset",
+      "like_to_view_ratio": 0.056,
+      "comment_lexicon_score": 0.93,
+      "intensity_accuracy_pct": 94,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Positioning"
+        },
+        {
+          "time_sec": 26,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 86,
+          "label": "Heel Tap"
+        },
+        {
+          "time_sec": 146,
+          "label": "Pilates Hundred"
+        },
+        {
+          "time_sec": 206,
+          "label": "Single Leg Stretch"
+        },
+        {
+          "time_sec": 266,
+          "label": "Double Leg Stretch"
+        },
+        {
+          "time_sec": 326,
+          "label": "Reverse Crunch"
+        },
+        {
+          "time_sec": 386,
+          "label": "Hollow Hold"
+        },
+        {
+          "time_sec": 446,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 506,
+          "label": "Supine Twist"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Dead Bug",
+          "time_sec": 26,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Heel Tap",
+          "time_sec": 86,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Pilates Hundred",
+          "time_sec": 146,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Single Leg Stretch",
+          "time_sec": 206,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Reverse Crunch",
+          "time_sec": 326,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Plank",
+          "time_sec": 446,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero crunches on neck or wrist weight bearing",
+        "Controlled Pilates breathing cues",
+        "95% active workout ratio"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_009",
+      "youtube_id": "JT4sB7d3F9z",
+      "title": "10 Min Low-Impact Standing Cardio Sweat",
+      "channel_id": "UCzH1h5W3b1z6oV0T2j5cY6A",
+      "channel_name": "Juice & Toya",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 600,
+      "duration_min": 10,
+      "start_at_sec": 18,
+      "active_ratio": 0.97,
+      "goals": [
+        "cardio"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "40s work / 20s march",
+      "like_to_view_ratio": 0.051,
+      "comment_lexicon_score": 0.91,
+      "intensity_accuracy_pct": 93,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Bell Start"
+        },
+        {
+          "time_sec": 18,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 78,
+          "label": "Step Jack"
+        },
+        {
+          "time_sec": 138,
+          "label": "Shadow Boxing"
+        },
+        {
+          "time_sec": 198,
+          "label": "Standing Knee Drive"
+        },
+        {
+          "time_sec": 258,
+          "label": "Jab Cross"
+        },
+        {
+          "time_sec": 318,
+          "label": "Step Touch"
+        },
+        {
+          "time_sec": 378,
+          "label": "Uppercut"
+        },
+        {
+          "time_sec": 438,
+          "label": "Grapevine"
+        },
+        {
+          "time_sec": 498,
+          "label": "Standing Oblique Crunch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Standing March",
+          "time_sec": 18,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Step Jack",
+          "time_sec": 78,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shadow Boxing",
+          "time_sec": 138,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Jab Cross",
+          "time_sec": 258,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Step Touch",
+          "time_sec": 378,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Grapevine",
+          "time_sec": 438,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero jumping \u2014 whisper-quiet apartment cardio",
+        "Starts moving in just 0:18",
+        "No mat or equipment needed"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_010",
+      "youtube_id": "CG5tL2x6V8n",
+      "title": "10 Min No-Equipment Forearm Core Finisher",
+      "channel_id": "UCpisV9dF1sA_n3mC6W9M3aA",
+      "channel_name": "Caroline Girvan",
+      "credibility_tier": "A+",
+      "credibility_score": 0.98,
+      "duration_sec": 600,
+      "duration_min": 10,
+      "start_at_sec": 20,
+      "active_ratio": 0.96,
+      "goals": [
+        "core"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "50s work / 10s rest",
+      "like_to_view_ratio": 0.059,
+      "comment_lexicon_score": 0.92,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Quick Ready"
+        },
+        {
+          "time_sec": 20,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 80,
+          "label": "Forearm Side Plank"
+        },
+        {
+          "time_sec": 140,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 200,
+          "label": "Leg Raise"
+        },
+        {
+          "time_sec": 260,
+          "label": "Bicycle Crunch"
+        },
+        {
+          "time_sec": 320,
+          "label": "Hollow Body Hold"
+        },
+        {
+          "time_sec": 380,
+          "label": "Flutter Kick"
+        },
+        {
+          "time_sec": 440,
+          "label": "Scissor Kick"
+        },
+        {
+          "time_sec": 500,
+          "label": "Reverse Crunch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Forearm Plank",
+          "time_sec": 20,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Side Plank",
+          "time_sec": 80,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 140,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Leg Raise",
+          "time_sec": 200,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bicycle Crunch",
+          "time_sec": 260,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Flutter Kick",
+          "time_sec": 380,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "96% active ratio with zero talking",
+        "All planks performed on forearms (no wrist load)",
+        "50s work / 10s rest brisk tempo"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_011",
+      "youtube_id": "HR6qW3e5R7t",
+      "title": "15 Min Silent Apartment Cardio (Zero Jumping)",
+      "channel_id": "UCsT_9F6Y3wQ9E2Y1oM2wP6A",
+      "channel_name": "Heather Robertson",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 16,
+      "active_ratio": 0.98,
+      "goals": [
+        "cardio",
+        "full_body"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.053,
+      "comment_lexicon_score": 0.93,
+      "intensity_accuracy_pct": 94,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Timer Go"
+        },
+        {
+          "time_sec": 16,
+          "label": "Low Impact Jack"
+        },
+        {
+          "time_sec": 76,
+          "label": "Shadow Boxing"
+        },
+        {
+          "time_sec": 136,
+          "label": "Standing Knee Drive"
+        },
+        {
+          "time_sec": 196,
+          "label": "Step Touch"
+        },
+        {
+          "time_sec": 256,
+          "label": "Jab Cross"
+        },
+        {
+          "time_sec": 316,
+          "label": "Standing Oblique Crunch"
+        },
+        {
+          "time_sec": 376,
+          "label": "Uppercut"
+        },
+        {
+          "time_sec": 436,
+          "label": "Speed Bag"
+        },
+        {
+          "time_sec": 496,
+          "label": "Grapevine"
+        },
+        {
+          "time_sec": 556,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 676,
+          "label": "Good Morning"
+        },
+        {
+          "time_sec": 796,
+          "label": "Calf Raise"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Low Impact Jack",
+          "time_sec": 16,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shadow Boxing",
+          "time_sec": 76,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Standing Knee Drive",
+          "time_sec": 136,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Step Touch",
+          "time_sec": 196,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Jab Cross",
+          "time_sec": 256,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Speed Bag",
+          "time_sec": 436,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "98% active \u2014 starts moving at 0:16",
+        "Verified zero jumping or floor noise",
+        "No equipment or floor work"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_012",
+      "youtube_id": "TM7uI4o8P2a",
+      "title": "15 Min Thoracic Spine & Shoulder Mobility",
+      "channel_id": "UCw8sH2nP5dY7k1M9j4B3v6Q",
+      "channel_name": "Tom Merrick",
+      "credibility_tier": "A",
+      "credibility_score": 0.95,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 34,
+      "active_ratio": 0.93,
+      "goals": [
+        "mobility"
+      ],
+      "equipment": [
+        "bodyweight",
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "60s controlled sets",
+      "like_to_view_ratio": 0.062,
+      "comment_lexicon_score": 0.95,
+      "intensity_accuracy_pct": 96,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Brief Setup"
+        },
+        {
+          "time_sec": 34,
+          "label": "Wall Angel"
+        },
+        {
+          "time_sec": 124,
+          "label": "Doorway Stretch"
+        },
+        {
+          "time_sec": 214,
+          "label": "Shoulder CAR"
+        },
+        {
+          "time_sec": 304,
+          "label": "Chest Opener"
+        },
+        {
+          "time_sec": 424,
+          "label": "Open Book Stretch"
+        },
+        {
+          "time_sec": 544,
+          "label": "Thoracic Rotation"
+        },
+        {
+          "time_sec": 664,
+          "label": "Sphinx Pose"
+        },
+        {
+          "time_sec": 784,
+          "label": "Supine Twist"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Wall Angel",
+          "time_sec": 34,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Doorway Stretch",
+          "time_sec": 124,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shoulder CAR",
+          "time_sec": 214,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Open Book Stretch",
+          "time_sec": 424,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Thoracic Rotation",
+          "time_sec": 544,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sphinx Pose",
+          "time_sec": 664,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Anatomical form cues with zero hype",
+        "No kneeling load or wrist extension",
+        "96% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_013",
+      "youtube_id": "FB8sD5f1G9h",
+      "title": "15 Min Resistance Band Posture & Upper Body",
+      "channel_id": "UCiP6wD_tYlYLYh3agzbByWQ",
+      "channel_name": "FitnessBlender",
+      "credibility_tier": "A+",
+      "credibility_score": 0.97,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 29,
+      "active_ratio": 0.94,
+      "goals": [
+        "strength"
+      ],
+      "equipment": [
+        "resistance_band"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.048,
+      "comment_lexicon_score": 0.91,
+      "intensity_accuracy_pct": 94,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Band Setup"
+        },
+        {
+          "time_sec": 29,
+          "label": "Band Pull-Apart"
+        },
+        {
+          "time_sec": 119,
+          "label": "Banded Row"
+        },
+        {
+          "time_sec": 209,
+          "label": "Banded Face Pull"
+        },
+        {
+          "time_sec": 299,
+          "label": "Banded Lateral Raise"
+        },
+        {
+          "time_sec": 389,
+          "label": "Banded Overhead Press"
+        },
+        {
+          "time_sec": 479,
+          "label": "Banded Bicep Curl"
+        },
+        {
+          "time_sec": 569,
+          "label": "Banded Tricep Pressdown"
+        },
+        {
+          "time_sec": 659,
+          "label": "Banded Chest Press"
+        },
+        {
+          "time_sec": 749,
+          "label": "Chest Opener"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Band Pull-Apart",
+          "time_sec": 29,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Row",
+          "time_sec": 119,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Face Pull",
+          "time_sec": 209,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Lateral Raise",
+          "time_sec": 299,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Overhead Press",
+          "time_sec": 389,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Bicep Curl",
+          "time_sec": 479,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "100% joint-friendly resistance band work",
+        "Standing only \u2014 zero wrist or knee stress",
+        "Clear posture cues throughout"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_014",
+      "youtube_id": "HC9jK6l2Z4x",
+      "title": "15 Min Bodyweight Strength Foundations (Beginner)",
+      "channel_id": "UCeJFgNKYpoZbS0W75J1bS7A",
+      "channel_name": "Hybrid Calisthenics",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 31,
+      "active_ratio": 0.92,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "Controlled reps + rest",
+      "like_to_view_ratio": 0.059,
+      "comment_lexicon_score": 0.96,
+      "intensity_accuracy_pct": 97,
+      "intensity_label": "Light-Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Progression Note"
+        },
+        {
+          "time_sec": 31,
+          "label": "Wall Push-Up"
+        },
+        {
+          "time_sec": 151,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 271,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 391,
+          "label": "Good Morning"
+        },
+        {
+          "time_sec": 511,
+          "label": "Standing Calf Raise"
+        },
+        {
+          "time_sec": 631,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 751,
+          "label": "Superman Hold"
+        },
+        {
+          "time_sec": 840,
+          "label": "Forward Fold"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Wall Push-Up",
+          "time_sec": 31,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 151,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 271,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Good Morning",
+          "time_sec": 391,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Standing Calf Raise",
+          "time_sec": 511,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Superman Hold",
+          "time_sec": 751,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Wall push-ups eliminate floor wrist load",
+        "Built-in regressions for every level",
+        "97% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_015",
+      "youtube_id": "MN1cV4b7N3q",
+      "title": "15 Min Pilates Core & Waist Toning",
+      "channel_id": "UCEbbyUS34aH5d2s7t0M3j6Q",
+      "channel_name": "Move With Nicole",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 25,
+      "active_ratio": 0.95,
+      "goals": [
+        "core"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "45s slow tempo / 15s breath",
+      "like_to_view_ratio": 0.055,
+      "comment_lexicon_score": 0.92,
+      "intensity_accuracy_pct": 93,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Breath Prep"
+        },
+        {
+          "time_sec": 25,
+          "label": "Roll Up"
+        },
+        {
+          "time_sec": 115,
+          "label": "Criss Cross"
+        },
+        {
+          "time_sec": 205,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 295,
+          "label": "Leg Raise"
+        },
+        {
+          "time_sec": 385,
+          "label": "Inner Thigh Lift"
+        },
+        {
+          "time_sec": 475,
+          "label": "Side-Lying Leg Lift"
+        },
+        {
+          "time_sec": 595,
+          "label": "Forearm Side Plank"
+        },
+        {
+          "time_sec": 715,
+          "label": "Windshield Wiper"
+        },
+        {
+          "time_sec": 805,
+          "label": "Spine Twist"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Roll Up",
+          "time_sec": 25,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Criss Cross",
+          "time_sec": 115,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 205,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Leg Raise",
+          "time_sec": 295,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Inner Thigh Lift",
+          "time_sec": 385,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Side Plank",
+          "time_sec": 595,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Mat-only, whisper quiet, zero jumping",
+        "Zero high-wrist plank holds",
+        "95% active ratio"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_016",
+      "youtube_id": "CG2bN5m8X1z",
+      "title": "15 Min Banded Glutes & Hamstrings Burn",
+      "channel_id": "UCpisV9dF1sA_n3mC6W9M3aA",
+      "channel_name": "Caroline Girvan",
+      "credibility_tier": "A+",
+      "credibility_score": 0.98,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 22,
+      "active_ratio": 0.97,
+      "goals": [
+        "strength"
+      ],
+      "equipment": [
+        "resistance_band",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "50s work / 10s rest",
+      "like_to_view_ratio": 0.057,
+      "comment_lexicon_score": 0.93,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Band On"
+        },
+        {
+          "time_sec": 22,
+          "label": "Banded Lateral Walk"
+        },
+        {
+          "time_sec": 112,
+          "label": "Banded Clamshell"
+        },
+        {
+          "time_sec": 202,
+          "label": "Banded Good Morning"
+        },
+        {
+          "time_sec": 292,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 382,
+          "label": "Bridge March"
+        },
+        {
+          "time_sec": 472,
+          "label": "Monster Walk"
+        },
+        {
+          "time_sec": 562,
+          "label": "Frog Pump"
+        },
+        {
+          "time_sec": 652,
+          "label": "Standing Hip Abduction"
+        },
+        {
+          "time_sec": 772,
+          "label": "Hamstring Walkout"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Banded Lateral Walk",
+          "time_sec": 22,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Clamshell",
+          "time_sec": 112,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Good Morning",
+          "time_sec": 202,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 292,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Monster Walk",
+          "time_sec": 472,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hamstring Walkout",
+          "time_sec": 652,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero lunges or deep knee flexion",
+        "50s work / 10s rest high efficiency",
+        "97% active ratio"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_017",
+      "youtube_id": "JT3wE6r9T1y",
+      "title": "20 Min Apartment-Safe Shadow Boxing Cardio",
+      "channel_id": "UCzH1h5W3b1z6oV0T2j5cY6A",
+      "channel_name": "Juice & Toya",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 21,
+      "active_ratio": 0.96,
+      "goals": [
+        "cardio",
+        "full_body"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.054,
+      "comment_lexicon_score": 0.94,
+      "intensity_accuracy_pct": 94,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Guard Up"
+        },
+        {
+          "time_sec": 21,
+          "label": "Jab Cross"
+        },
+        {
+          "time_sec": 141,
+          "label": "Uppercut"
+        },
+        {
+          "time_sec": 261,
+          "label": "Shadow Boxing"
+        },
+        {
+          "time_sec": 381,
+          "label": "Standing Knee Drive"
+        },
+        {
+          "time_sec": 501,
+          "label": "Speed Bag"
+        },
+        {
+          "time_sec": 621,
+          "label": "Step Jack"
+        },
+        {
+          "time_sec": 741,
+          "label": "Standing Oblique Crunch"
+        },
+        {
+          "time_sec": 861,
+          "label": "Step Touch"
+        },
+        {
+          "time_sec": 981,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 1100,
+          "label": "Shoulder Stretch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Jab Cross",
+          "time_sec": 21,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Uppercut",
+          "time_sec": 141,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shadow Boxing",
+          "time_sec": 261,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Standing Knee Drive",
+          "time_sec": 381,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Speed Bag",
+          "time_sec": 501,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Step Jack",
+          "time_sec": 621,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero floor work \u2014 zero wrist or knee stress",
+        "High heart rate with silent footwork",
+        "96% active ratio"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_018",
+      "youtube_id": "FB4rT7y2U8i",
+      "title": "20 Min Low-Impact Cardio (Quiet Floors)",
+      "channel_id": "UCiP6wD_tYlYLYh3agzbByWQ",
+      "channel_name": "FitnessBlender",
+      "credibility_tier": "A+",
+      "credibility_score": 0.97,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 30,
+      "active_ratio": 0.93,
+      "goals": [
+        "cardio"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.05,
+      "comment_lexicon_score": 0.91,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Warmup Note"
+        },
+        {
+          "time_sec": 30,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 150,
+          "label": "Low Impact Jack"
+        },
+        {
+          "time_sec": 270,
+          "label": "Step Touch"
+        },
+        {
+          "time_sec": 390,
+          "label": "Standing Knee Drive"
+        },
+        {
+          "time_sec": 510,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 630,
+          "label": "Good Morning"
+        },
+        {
+          "time_sec": 750,
+          "label": "Shadow Boxing"
+        },
+        {
+          "time_sec": 870,
+          "label": "Grapevine"
+        },
+        {
+          "time_sec": 990,
+          "label": "Standing Kickback"
+        },
+        {
+          "time_sec": 1110,
+          "label": "Cooldown"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Standing March",
+          "time_sec": 30,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Low Impact Jack",
+          "time_sec": 150,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Step Touch",
+          "time_sec": 270,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 510,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shadow Boxing",
+          "time_sec": 750,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Grapevine",
+          "time_sec": 870,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero plyometrics verified across 11 chapters",
+        "Calm pacing cues with built-in modifiers",
+        "95% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_019",
+      "youtube_id": "AD5yU8i3O9p",
+      "title": "20 Min Gentle Full-Body Yoga Stretch",
+      "channel_id": "UCFKE7WVJfvaHW5q283SxchA",
+      "channel_name": "Yoga With Adriene",
+      "credibility_tier": "A+",
+      "credibility_score": 0.96,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 38,
+      "active_ratio": 0.92,
+      "goals": [
+        "mobility"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "Slow breath-led flow",
+      "like_to_view_ratio": 0.065,
+      "comment_lexicon_score": 0.96,
+      "intensity_accuracy_pct": 98,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Arrival"
+        },
+        {
+          "time_sec": 38,
+          "label": "Standing Forward Fold"
+        },
+        {
+          "time_sec": 158,
+          "label": "Arm Circle"
+        },
+        {
+          "time_sec": 278,
+          "label": "Chest Opener"
+        },
+        {
+          "time_sec": 398,
+          "label": "Butterfly Stretch"
+        },
+        {
+          "time_sec": 518,
+          "label": "Seated Straddle"
+        },
+        {
+          "time_sec": 638,
+          "label": "90/90 Hip Switch"
+        },
+        {
+          "time_sec": 758,
+          "label": "Figure Four Stretch"
+        },
+        {
+          "time_sec": 878,
+          "label": "Supine Twist"
+        },
+        {
+          "time_sec": 1020,
+          "label": "Savasana"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Standing Forward Fold",
+          "time_sec": 38,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Butterfly Stretch",
+          "time_sec": 398,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "90/90 Hip Switch",
+          "time_sec": 638,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Figure Four Stretch",
+          "time_sec": 758,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Supine Twist",
+          "time_sec": 878,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Savasana",
+          "time_sec": 1020,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "100% wrist-free and knee-free sequence",
+        "Restorative calm narration",
+        "98% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_020",
+      "youtube_id": "MN6iO9p4A1s",
+      "title": "20 Min Silent Mat Pilates Full Body",
+      "channel_id": "UCEbbyUS34aH5d2s7t0M3j6Q",
+      "channel_name": "Move With Nicole",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 27,
+      "active_ratio": 0.95,
+      "goals": [
+        "core",
+        "full_body"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "45s slow tempo / 15s transition",
+      "like_to_view_ratio": 0.058,
+      "comment_lexicon_score": 0.94,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Centering"
+        },
+        {
+          "time_sec": 27,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 147,
+          "label": "Bridge March"
+        },
+        {
+          "time_sec": 267,
+          "label": "Single-Leg Glute Bridge"
+        },
+        {
+          "time_sec": 387,
+          "label": "Side-Lying Leg Lift"
+        },
+        {
+          "time_sec": 507,
+          "label": "Clamshell"
+        },
+        {
+          "time_sec": 627,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 747,
+          "label": "Single Leg Stretch"
+        },
+        {
+          "time_sec": 867,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 987,
+          "label": "Swimmer"
+        },
+        {
+          "time_sec": 1100,
+          "label": "Spine Twist"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Glute Bridge",
+          "time_sec": 27,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Side-Lying Leg Lift",
+          "time_sec": 387,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Clamshell",
+          "time_sec": 507,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 627,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Plank",
+          "time_sec": 867,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Swimmer",
+          "time_sec": 987,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero kneeling or wrist-load postures",
+        "Whisper-quiet mat flow",
+        "95% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_021",
+      "youtube_id": "HR7pA1s5D2f",
+      "title": "20 Min Core & Glute Resistance Band Tone",
+      "channel_id": "UCsT_9F6Y3wQ9E2Y1oM2wP6A",
+      "channel_name": "Heather Robertson",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 22,
+      "active_ratio": 0.96,
+      "goals": [
+        "core",
+        "strength"
+      ],
+      "equipment": [
+        "resistance_band",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.049,
+      "comment_lexicon_score": 0.9,
+      "intensity_accuracy_pct": 92,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Timer Ready"
+        },
+        {
+          "time_sec": 22,
+          "label": "Banded Clamshell"
+        },
+        {
+          "time_sec": 122,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 242,
+          "label": "Banded Lateral Walk"
+        },
+        {
+          "time_sec": 362,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 482,
+          "label": "Reverse Crunch"
+        },
+        {
+          "time_sec": 602,
+          "label": "Heel Tap"
+        },
+        {
+          "time_sec": 722,
+          "label": "Forearm Side Plank"
+        },
+        {
+          "time_sec": 842,
+          "label": "Hollow Hold"
+        },
+        {
+          "time_sec": 962,
+          "label": "Banded Good Morning"
+        },
+        {
+          "time_sec": 1080,
+          "label": "Stretch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Banded Clamshell",
+          "time_sec": 22,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 122,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Lateral Walk",
+          "time_sec": 242,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 362,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Side Plank",
+          "time_sec": 722,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Good Morning",
+          "time_sec": 962,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Minimal talk timer format",
+        "No jumping, knee stress, or wrist load",
+        "96% active workout ratio"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_022",
+      "youtube_id": "CG8sD2f6G3h",
+      "title": "30 Min Full Body Dumbbell Strength (No Jumping)",
+      "channel_id": "UCpisV9dF1sA_n3mC6W9M3aA",
+      "channel_name": "Caroline Girvan",
+      "credibility_tier": "A+",
+      "credibility_score": 0.98,
+      "duration_sec": 1800,
+      "duration_min": 30,
+      "start_at_sec": 30,
+      "active_ratio": 0.96,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.06,
+      "comment_lexicon_score": 0.95,
+      "intensity_accuracy_pct": 96,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Ready Cue"
+        },
+        {
+          "time_sec": 30,
+          "label": "Romanian Deadlift"
+        },
+        {
+          "time_sec": 180,
+          "label": "Floor Press"
+        },
+        {
+          "time_sec": 330,
+          "label": "Bent-Over Row"
+        },
+        {
+          "time_sec": 480,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 630,
+          "label": "Overhead Press"
+        },
+        {
+          "time_sec": 780,
+          "label": "Weighted Glute Bridge"
+        },
+        {
+          "time_sec": 930,
+          "label": "Arnold Press"
+        },
+        {
+          "time_sec": 1080,
+          "label": "Hammer Curl"
+        },
+        {
+          "time_sec": 1230,
+          "label": "Skull Crusher"
+        },
+        {
+          "time_sec": 1380,
+          "label": "Lateral Raise"
+        },
+        {
+          "time_sec": 1530,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 1680,
+          "label": "Cool Down"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Romanian Deadlift",
+          "time_sec": 30,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Floor Press",
+          "time_sec": 180,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bent-Over Row",
+          "time_sec": 330,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 480,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Overhead Press",
+          "time_sec": 630,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 1530,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero lunges, burpees, or wrist holds",
+        "45s work / 15s rest with next-move preview",
+        "96% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_023",
+      "youtube_id": "FB9fG3h7J4k",
+      "title": "30 Min Joint-Friendly Total Body Strength",
+      "channel_id": "UCiP6wD_tYlYLYh3agzbByWQ",
+      "channel_name": "FitnessBlender",
+      "credibility_tier": "A+",
+      "credibility_score": 0.97,
+      "duration_sec": 1800,
+      "duration_min": 30,
+      "start_at_sec": 34,
+      "active_ratio": 0.93,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.053,
+      "comment_lexicon_score": 0.93,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Brief Intro"
+        },
+        {
+          "time_sec": 34,
+          "label": "Sumo Deadlift"
+        },
+        {
+          "time_sec": 184,
+          "label": "Dumbbell Chest Press"
+        },
+        {
+          "time_sec": 334,
+          "label": "Single-Arm Row"
+        },
+        {
+          "time_sec": 484,
+          "label": "Shoulder Press"
+        },
+        {
+          "time_sec": 634,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 784,
+          "label": "Rear Delt Fly"
+        },
+        {
+          "time_sec": 934,
+          "label": "Bicep Curl"
+        },
+        {
+          "time_sec": 1084,
+          "label": "Tricep Kickback"
+        },
+        {
+          "time_sec": 1234,
+          "label": "Standing Calf Raise"
+        },
+        {
+          "time_sec": 1384,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 1534,
+          "label": "Hollow Hold"
+        },
+        {
+          "time_sec": 1680,
+          "label": "Cooldown"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Sumo Deadlift",
+          "time_sec": 34,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dumbbell Chest Press",
+          "time_sec": 184,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Single-Arm Row",
+          "time_sec": 334,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shoulder Press",
+          "time_sec": 484,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 634,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 1384,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "No high-shear knee movements across 13 chapters",
+        "Calm form coaching & tempo reminders",
+        "95% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_024",
+      "youtube_id": "TM1hJ4k8L5z",
+      "title": "30 Min Full-Body Mobility & Hip Unwind",
+      "channel_id": "UCw8sH2nP5dY7k1M9j4B3v6Q",
+      "channel_name": "Tom Merrick",
+      "credibility_tier": "A",
+      "credibility_score": 0.95,
+      "duration_sec": 1800,
+      "duration_min": 30,
+      "start_at_sec": 36,
+      "active_ratio": 0.94,
+      "goals": [
+        "mobility",
+        "full_body"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "60\u201390s guided holds",
+      "like_to_view_ratio": 0.061,
+      "comment_lexicon_score": 0.95,
+      "intensity_accuracy_pct": 97,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Session Overview"
+        },
+        {
+          "time_sec": 36,
+          "label": "Shoulder CAR"
+        },
+        {
+          "time_sec": 186,
+          "label": "Wall Angel"
+        },
+        {
+          "time_sec": 336,
+          "label": "Standing Forward Fold"
+        },
+        {
+          "time_sec": 486,
+          "label": "Hamstring Sweep"
+        },
+        {
+          "time_sec": 636,
+          "label": "Hip CAR"
+        },
+        {
+          "time_sec": 786,
+          "label": "90/90 Hip Switch"
+        },
+        {
+          "time_sec": 936,
+          "label": "Open Book Stretch"
+        },
+        {
+          "time_sec": 1086,
+          "label": "Butterfly Stretch"
+        },
+        {
+          "time_sec": 1236,
+          "label": "Seated Straddle"
+        },
+        {
+          "time_sec": 1386,
+          "label": "Figure Four Stretch"
+        },
+        {
+          "time_sec": 1536,
+          "label": "Supine Twist"
+        },
+        {
+          "time_sec": 1680,
+          "label": "Finish"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Shoulder CAR",
+          "time_sec": 36,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Wall Angel",
+          "time_sec": 186,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hip CAR",
+          "time_sec": 636,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "90/90 Hip Switch",
+          "time_sec": 786,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Open Book Stretch",
+          "time_sec": 936,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Figure Four Stretch",
+          "time_sec": 1386,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero kneeling or wrist pressure",
+        "Clear anatomical cueing",
+        "97% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_025",
+      "youtube_id": "JT2kL5z9X6c",
+      "title": "30 Min Low-Impact Cardio & Core Endurance",
+      "channel_id": "UCzH1h5W3b1z6oV0T2j5cY6A",
+      "channel_name": "Juice & Toya",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 1800,
+      "duration_min": 30,
+      "start_at_sec": 26,
+      "active_ratio": 0.96,
+      "goals": [
+        "cardio",
+        "core"
+      ],
+      "equipment": [
+        "bodyweight",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.052,
+      "comment_lexicon_score": 0.92,
+      "intensity_accuracy_pct": 93,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Start Bell"
+        },
+        {
+          "time_sec": 26,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 176,
+          "label": "Shadow Boxing"
+        },
+        {
+          "time_sec": 326,
+          "label": "Step Jack"
+        },
+        {
+          "time_sec": 476,
+          "label": "Jab Cross"
+        },
+        {
+          "time_sec": 626,
+          "label": "Standing Knee Drive"
+        },
+        {
+          "time_sec": 776,
+          "label": "Standing Oblique Crunch"
+        },
+        {
+          "time_sec": 926,
+          "label": "Uppercut"
+        },
+        {
+          "time_sec": 1076,
+          "label": "Grapevine"
+        },
+        {
+          "time_sec": 1226,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 1376,
+          "label": "Bicycle Crunch"
+        },
+        {
+          "time_sec": 1526,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 1680,
+          "label": "Cooldown"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Standing March",
+          "time_sec": 26,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shadow Boxing",
+          "time_sec": 176,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Step Jack",
+          "time_sec": 326,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Jab Cross",
+          "time_sec": 476,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 1226,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Plank",
+          "time_sec": 1526,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Whisper-quiet cardio block before core finisher",
+        "96% active workout ratio",
+        "Zero jumping or wrist loading"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_026",
+      "youtube_id": "MN3zX6c1V7b",
+      "title": "30 Min Calm Pilates Core & Posture Flow",
+      "channel_id": "UCEbbyUS34aH5d2s7t0M3j6Q",
+      "channel_name": "Move With Nicole",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 1860,
+      "duration_min": 31,
+      "start_at_sec": 29,
+      "active_ratio": 0.95,
+      "goals": [
+        "core",
+        "mobility"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "Controlled slow tempo",
+      "like_to_view_ratio": 0.057,
+      "comment_lexicon_score": 0.94,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Breath Focus"
+        },
+        {
+          "time_sec": 29,
+          "label": "Roll Up"
+        },
+        {
+          "time_sec": 209,
+          "label": "Pilates Hundred"
+        },
+        {
+          "time_sec": 389,
+          "label": "Single Leg Stretch"
+        },
+        {
+          "time_sec": 569,
+          "label": "Double Leg Stretch"
+        },
+        {
+          "time_sec": 749,
+          "label": "Criss Cross"
+        },
+        {
+          "time_sec": 929,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 1109,
+          "label": "Side-Lying Leg Lift"
+        },
+        {
+          "time_sec": 1289,
+          "label": "Clamshell"
+        },
+        {
+          "time_sec": 1469,
+          "label": "Swimmer"
+        },
+        {
+          "time_sec": 1649,
+          "label": "Spine Twist"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Roll Up",
+          "time_sec": 29,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Pilates Hundred",
+          "time_sec": 209,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Single Leg Stretch",
+          "time_sec": 389,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 929,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Side-Lying Leg Lift",
+          "time_sec": 1109,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Spine Twist",
+          "time_sec": 1649,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero floor wrist holds or kneeling",
+        "Gentle spine & core cues throughout",
+        "95% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_027",
+      "youtube_id": "HC4cV7b2N8m",
+      "title": "30 Min Calisthenics Foundations & Mobility",
+      "channel_id": "UCeJFgNKYpoZbS0W75J1bS7A",
+      "channel_name": "Hybrid Calisthenics",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 1680,
+      "duration_min": 28,
+      "start_at_sec": 35,
+      "active_ratio": 0.91,
+      "goals": [
+        "strength",
+        "mobility"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "3 sets \u00b7 45s rest",
+      "like_to_view_ratio": 0.058,
+      "comment_lexicon_score": 0.95,
+      "intensity_accuracy_pct": 96,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Quick Intro"
+        },
+        {
+          "time_sec": 35,
+          "label": "Wall Push-Up"
+        },
+        {
+          "time_sec": 215,
+          "label": "Good Morning"
+        },
+        {
+          "time_sec": 395,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 575,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 755,
+          "label": "Standing Calf Raise"
+        },
+        {
+          "time_sec": 935,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 1115,
+          "label": "Superman Hold"
+        },
+        {
+          "time_sec": 1295,
+          "label": "Wall Angel"
+        },
+        {
+          "time_sec": 1475,
+          "label": "Standing Forward Fold"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Wall Push-Up",
+          "time_sec": 35,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Good Morning",
+          "time_sec": 215,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 395,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 575,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dead Bug",
+          "time_sec": 935,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Wall Angel",
+          "time_sec": 1295,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Beginner-safe regressions for every move",
+        "Joint-friendly standing + supine layout",
+        "96% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_028",
+      "youtube_id": "CG5bN8m3Q9w",
+      "title": "45 Min Complete Dumbbell Strength Session",
+      "channel_id": "UCpisV9dF1sA_n3mC6W9M3aA",
+      "channel_name": "Caroline Girvan",
+      "credibility_tier": "A+",
+      "credibility_score": 0.98,
+      "duration_sec": 2760,
+      "duration_min": 46,
+      "start_at_sec": 36,
+      "active_ratio": 0.96,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.062,
+      "comment_lexicon_score": 0.95,
+      "intensity_accuracy_pct": 97,
+      "intensity_label": "High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Timer Ready"
+        },
+        {
+          "time_sec": 36,
+          "label": "Romanian Deadlift"
+        },
+        {
+          "time_sec": 276,
+          "label": "Sumo Squat"
+        },
+        {
+          "time_sec": 516,
+          "label": "Dumbbell Chest Press"
+        },
+        {
+          "time_sec": 756,
+          "label": "Bent-Over Row"
+        },
+        {
+          "time_sec": 996,
+          "label": "Overhead Press"
+        },
+        {
+          "time_sec": 1236,
+          "label": "Weighted Glute Bridge"
+        },
+        {
+          "time_sec": 1476,
+          "label": "Single-Arm Row"
+        },
+        {
+          "time_sec": 1716,
+          "label": "Lateral Raise"
+        },
+        {
+          "time_sec": 1956,
+          "label": "Arnold Press"
+        },
+        {
+          "time_sec": 2196,
+          "label": "Hammer Curl"
+        },
+        {
+          "time_sec": 2436,
+          "label": "Tricep Extension"
+        },
+        {
+          "time_sec": 2610,
+          "label": "Cool Down"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Romanian Deadlift",
+          "time_sec": 36,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Squat",
+          "time_sec": 276,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dumbbell Chest Press",
+          "time_sec": 516,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bent-Over Row",
+          "time_sec": 756,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Overhead Press",
+          "time_sec": 996,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hammer Curl",
+          "time_sec": 2196,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "96% active \u2014 zero wasted talk over 46m",
+        "Zero jumping or high-shear knee lunges",
+        "97% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_029",
+      "youtube_id": "FB6mQ9w4E1r",
+      "title": "45 Min Low-Impact Full Body Strength & Conditioning",
+      "channel_id": "UCiP6wD_tYlYLYh3agzbByWQ",
+      "channel_name": "FitnessBlender",
+      "credibility_tier": "A+",
+      "credibility_score": 0.97,
+      "duration_sec": 2700,
+      "duration_min": 45,
+      "start_at_sec": 38,
+      "active_ratio": 0.93,
+      "goals": [
+        "strength",
+        "cardio",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.055,
+      "comment_lexicon_score": 0.93,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Session Intro"
+        },
+        {
+          "time_sec": 38,
+          "label": "Standing March"
+        },
+        {
+          "time_sec": 218,
+          "label": "Low Impact Jack"
+        },
+        {
+          "time_sec": 458,
+          "label": "Sumo Deadlift"
+        },
+        {
+          "time_sec": 698,
+          "label": "Floor Press"
+        },
+        {
+          "time_sec": 938,
+          "label": "Bent-Over Row"
+        },
+        {
+          "time_sec": 1178,
+          "label": "Shoulder Press"
+        },
+        {
+          "time_sec": 1418,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 1658,
+          "label": "Shadow Boxing"
+        },
+        {
+          "time_sec": 1898,
+          "label": "Dead Bug"
+        },
+        {
+          "time_sec": 2138,
+          "label": "Forearm Plank"
+        },
+        {
+          "time_sec": 2378,
+          "label": "Supine Twist"
+        },
+        {
+          "time_sec": 2580,
+          "label": "Stretch"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Standing March",
+          "time_sec": 38,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Low Impact Jack",
+          "time_sec": 218,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sumo Deadlift",
+          "time_sec": 458,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Floor Press",
+          "time_sec": 698,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shadow Boxing",
+          "time_sec": 1658,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Forearm Plank",
+          "time_sec": 2138,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero plyometrics across entire 45m session",
+        "Balanced strength + quiet cardio blocks",
+        "95% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_030",
+      "youtube_id": "TM7wE1r5T2y",
+      "title": "45 Min Complete Mobility & Recovery Practice",
+      "channel_id": "UCw8sH2nP5dY7k1M9j4B3v6Q",
+      "channel_name": "Tom Merrick",
+      "credibility_tier": "A",
+      "credibility_score": 0.95,
+      "duration_sec": 2700,
+      "duration_min": 45,
+      "start_at_sec": 40,
+      "active_ratio": 0.94,
+      "goals": [
+        "mobility"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "90s deep mobility holds",
+      "like_to_view_ratio": 0.06,
+      "comment_lexicon_score": 0.96,
+      "intensity_accuracy_pct": 98,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Overview"
+        },
+        {
+          "time_sec": 40,
+          "label": "Neck Roll"
+        },
+        {
+          "time_sec": 220,
+          "label": "Shoulder CAR"
+        },
+        {
+          "time_sec": 460,
+          "label": "Wall Angel"
+        },
+        {
+          "time_sec": 700,
+          "label": "Doorway Stretch"
+        },
+        {
+          "time_sec": 940,
+          "label": "Standing Forward Fold"
+        },
+        {
+          "time_sec": 1180,
+          "label": "Hip CAR"
+        },
+        {
+          "time_sec": 1420,
+          "label": "90/90 Hip Switch"
+        },
+        {
+          "time_sec": 1660,
+          "label": "Open Book Stretch"
+        },
+        {
+          "time_sec": 1900,
+          "label": "Butterfly Stretch"
+        },
+        {
+          "time_sec": 2140,
+          "label": "Seated Straddle"
+        },
+        {
+          "time_sec": 2380,
+          "label": "Figure Four Stretch"
+        },
+        {
+          "time_sec": 2560,
+          "label": "Savasana"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Neck Roll",
+          "time_sec": 40,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Shoulder CAR",
+          "time_sec": 220,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Wall Angel",
+          "time_sec": 460,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Hip CAR",
+          "time_sec": 1180,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "90/90 Hip Switch",
+          "time_sec": 1420,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Savasana",
+          "time_sec": 2560,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "100% knee-friendly & wrist-free floor work",
+        "Deep unhurried coaching cues",
+        "98% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_031",
+      "youtube_id": "AD8rT2y6U3i",
+      "title": "45 Min Slow Restorative Yin & Unwind",
+      "channel_id": "UCFKE7WVJfvaHW5q283SxchA",
+      "channel_name": "Yoga With Adriene",
+      "credibility_tier": "A+",
+      "credibility_score": 0.96,
+      "duration_sec": 2835,
+      "duration_min": 47,
+      "start_at_sec": 45,
+      "active_ratio": 0.91,
+      "goals": [
+        "mobility"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "2-3 min restorative holds",
+      "like_to_view_ratio": 0.063,
+      "comment_lexicon_score": 0.96,
+      "intensity_accuracy_pct": 97,
+      "intensity_label": "Light",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Settling In"
+        },
+        {
+          "time_sec": 45,
+          "label": "Butterfly Stretch"
+        },
+        {
+          "time_sec": 345,
+          "label": "Seated Straddle"
+        },
+        {
+          "time_sec": 645,
+          "label": "Standing Forward Fold"
+        },
+        {
+          "time_sec": 945,
+          "label": "Sphinx Pose"
+        },
+        {
+          "time_sec": 1245,
+          "label": "Figure Four Stretch"
+        },
+        {
+          "time_sec": 1545,
+          "label": "Open Book Stretch"
+        },
+        {
+          "time_sec": 1845,
+          "label": "Supine Twist"
+        },
+        {
+          "time_sec": 2145,
+          "label": "Windshield Wiper"
+        },
+        {
+          "time_sec": 2445,
+          "label": "Savasana"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Butterfly Stretch",
+          "time_sec": 45,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Seated Straddle",
+          "time_sec": 345,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Sphinx Pose",
+          "time_sec": 945,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Figure Four Stretch",
+          "time_sec": 1245,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Supine Twist",
+          "time_sec": 1845,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Savasana",
+          "time_sec": 2445,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Zero floor kneeling or wrist extension",
+        "Quiet restorative evening pace",
+        "97% rated intensity accurate"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_032",
+      "youtube_id": "AN1yU3i7O4p",
+      "title": "20 Min Sweaty HIIT Shred (No Equipment)",
+      "channel_id": "UCv9P5rG7pL1t9n2K8d3xH2Q",
+      "channel_name": "Growingannanas",
+      "credibility_tier": "B+",
+      "credibility_score": 0.87,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 26,
+      "active_ratio": 0.95,
+      "goals": [
+        "cardio",
+        "full_body"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.044,
+      "comment_lexicon_score": 0.78,
+      "intensity_accuracy_pct": 86,
+      "intensity_label": "High",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": false,
+        "silent_apartment": false,
+        "no_wrist_load": false,
+        "beginner_safe": false
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Warmup"
+        },
+        {
+          "time_sec": 26,
+          "label": "Jumping Jack"
+        },
+        {
+          "time_sec": 146,
+          "label": "Burpee"
+        },
+        {
+          "time_sec": 266,
+          "label": "High Knee"
+        },
+        {
+          "time_sec": 375,
+          "label": "Jump Squat"
+        },
+        {
+          "time_sec": 506,
+          "label": "Mountain Climber"
+        },
+        {
+          "time_sec": 626,
+          "label": "Skater Jump"
+        },
+        {
+          "time_sec": 746,
+          "label": "Lunge Jump"
+        },
+        {
+          "time_sec": 866,
+          "label": "Tuck Jump"
+        },
+        {
+          "time_sec": 986,
+          "label": "Plank Jack"
+        },
+        {
+          "time_sec": 1100,
+          "label": "Cooldown"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Jumping Jack",
+          "time_sec": 26,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Burpee",
+          "time_sec": 146,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": true,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Jump Squat",
+          "time_sec": 375,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Mountain Climber",
+          "time_sec": 506,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": true,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Tuck Jump",
+          "time_sec": 866,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        }
+      ],
+      "match_highlights": [
+        "High-intensity plyometric conditioning",
+        "40s work / 20s rest crisp timer"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_033",
+      "youtube_id": "AN2iO4p8A5s",
+      "title": "15 Min Fat-Burn Cardio Blast",
+      "channel_id": "UCv9P5rG7pL1t9n2K8d3xH2Q",
+      "channel_name": "Growingannanas",
+      "credibility_tier": "B+",
+      "credibility_score": 0.87,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 21,
+      "active_ratio": 0.96,
+      "goals": [
+        "cardio"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.042,
+      "comment_lexicon_score": 0.76,
+      "intensity_accuracy_pct": 84,
+      "intensity_label": "High",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": false,
+        "silent_apartment": false,
+        "no_wrist_load": false,
+        "beginner_safe": false
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Timer Go"
+        },
+        {
+          "time_sec": 21,
+          "label": "High Knee"
+        },
+        {
+          "time_sec": 130,
+          "label": "Burpee"
+        },
+        {
+          "time_sec": 240,
+          "label": "Star Jump"
+        },
+        {
+          "time_sec": 360,
+          "label": "Pop Squat"
+        },
+        {
+          "time_sec": 480,
+          "label": "Skater Hop"
+        },
+        {
+          "time_sec": 600,
+          "label": "Butt Kick"
+        },
+        {
+          "time_sec": 720,
+          "label": "Plank Jack"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "High Knee",
+          "time_sec": 21,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Burpee",
+          "time_sec": 130,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": true,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Star Jump",
+          "time_sec": 240,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Pop Squat",
+          "time_sec": 360,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Fastest paced cardio intervals",
+        "96% active workout ratio"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_034",
+      "youtube_id": "AN3pA5s9D6f",
+      "title": "30 Min Intense Full Body Plyo & Abs",
+      "channel_id": "UCv9P5rG7pL1t9n2K8d3xH2Q",
+      "channel_name": "Growingannanas",
+      "credibility_tier": "B+",
+      "credibility_score": 0.87,
+      "duration_sec": 1800,
+      "duration_min": 30,
+      "start_at_sec": 29,
+      "active_ratio": 0.94,
+      "goals": [
+        "cardio",
+        "full_body",
+        "core"
+      ],
+      "equipment": [
+        "bodyweight",
+        "mat_only"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.045,
+      "comment_lexicon_score": 0.79,
+      "intensity_accuracy_pct": 85,
+      "intensity_label": "High",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": false,
+        "silent_apartment": false,
+        "no_wrist_load": false,
+        "beginner_safe": false
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Start"
+        },
+        {
+          "time_sec": 29,
+          "label": "Jumping Jack"
+        },
+        {
+          "time_sec": 180,
+          "label": "Jump Squat"
+        },
+        {
+          "time_sec": 360,
+          "label": "Reverse Lunge"
+        },
+        {
+          "time_sec": 540,
+          "label": "Mountain Climber"
+        },
+        {
+          "time_sec": 720,
+          "label": "Burpee"
+        },
+        {
+          "time_sec": 900,
+          "label": "Push-Up"
+        },
+        {
+          "time_sec": 1080,
+          "label": "Bicycle Crunch"
+        },
+        {
+          "time_sec": 1260,
+          "label": "V-Up"
+        },
+        {
+          "time_sec": 1440,
+          "label": "High Plank"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Jumping Jack",
+          "time_sec": 29,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Jump Squat",
+          "time_sec": 180,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Reverse Lunge",
+          "time_sec": 360,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Burpee",
+          "time_sec": 720,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": true,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "V-Up",
+          "time_sec": 1260,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        }
+      ],
+      "match_highlights": [
+        "Full-body plyometric + core stamina block",
+        "Continuous upbeat pacing"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_035",
+      "youtube_id": "AN4sD6f1G7h",
+      "title": "10 Min Killer Lower Body & Lunges",
+      "channel_id": "UCv9P5rG7pL1t9n2K8d3xH2Q",
+      "channel_name": "Growingannanas",
+      "credibility_tier": "B+",
+      "credibility_score": 0.87,
+      "duration_sec": 600,
+      "duration_min": 10,
+      "start_at_sec": 18,
+      "active_ratio": 0.96,
+      "goals": [
+        "strength"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.043,
+      "comment_lexicon_score": 0.8,
+      "intensity_accuracy_pct": 88,
+      "intensity_label": "High",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": false,
+        "silent_apartment": false,
+        "no_wrist_load": true,
+        "beginner_safe": false
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Go"
+        },
+        {
+          "time_sec": 18,
+          "label": "Reverse Lunge"
+        },
+        {
+          "time_sec": 120,
+          "label": "Curtsy Lunge"
+        },
+        {
+          "time_sec": 240,
+          "label": "Pulse Squat"
+        },
+        {
+          "time_sec": 360,
+          "label": "Jump Squat"
+        },
+        {
+          "time_sec": 480,
+          "label": "Wall Sit"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Reverse Lunge",
+          "time_sec": 18,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Curtsy Lunge",
+          "time_sec": 120,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Pulse Squat",
+          "time_sec": 240,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Jump Squat",
+          "time_sec": 360,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": true,
+            "noisy": true,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Wall Sit",
+          "time_sec": 480,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Focused quad and glute burn",
+        "Zero equipment needed"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_036",
+      "youtube_id": "SY5fG7h2J8k",
+      "title": "20 Min Strength Q&A + Live Dumbbell Flow",
+      "channel_id": "UCkD3X8pW2mQ4v7R1n9T5b2A",
+      "channel_name": "Sydney Cummings Houdyshell",
+      "credibility_tier": "A",
+      "credibility_score": 0.92,
+      "duration_sec": 1335,
+      "duration_min": 22,
+      "start_at_sec": 220,
+      "active_ratio": 0.64,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "3 sets \u00b7 45s rest",
+      "like_to_view_ratio": 0.031,
+      "comment_lexicon_score": 0.62,
+      "intensity_accuracy_pct": 74,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": false,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Live Chat & Program Intro"
+        },
+        {
+          "time_sec": 220,
+          "label": "Goblet Squat"
+        },
+        {
+          "time_sec": 400,
+          "label": "Overhead Press"
+        },
+        {
+          "time_sec": 580,
+          "label": "Bent-Over Row"
+        },
+        {
+          "time_sec": 760,
+          "label": "Reverse Lunge"
+        },
+        {
+          "time_sec": 940,
+          "label": "Push-Up"
+        },
+        {
+          "time_sec": 1120,
+          "label": "Outro & Q&A"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Goblet Squat",
+          "time_sec": 220,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Overhead Press",
+          "time_sec": 400,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bent-Over Row",
+          "time_sec": 580,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Reverse Lunge",
+          "time_sec": 760,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Push-Up",
+          "time_sec": 940,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Extended live Q&A intro before movement starts",
+        "Coaching cues for compound lifts"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z",
+      "intro_talk_sec": 220
+    },
+    {
+      "id": "ff_037",
+      "youtube_id": "HC6gH8j3K9l",
+      "title": "20 Min Bodyweight Push-Up & Squat Progression",
+      "channel_id": "UCeJFgNKYpoZbS0W75J1bS7A",
+      "channel_name": "Hybrid Calisthenics",
+      "credibility_tier": "A",
+      "credibility_score": 0.94,
+      "duration_sec": 1200,
+      "duration_min": 20,
+      "start_at_sec": 28,
+      "active_ratio": 0.93,
+      "goals": [
+        "strength"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "3 sets \u00b7 controlled tempo",
+      "like_to_view_ratio": 0.058,
+      "comment_lexicon_score": 0.94,
+      "intensity_accuracy_pct": 95,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": false,
+        "beginner_safe": false
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Warmup Note"
+        },
+        {
+          "time_sec": 28,
+          "label": "Push-Up"
+        },
+        {
+          "time_sec": 180,
+          "label": "Diamond Push-Up"
+        },
+        {
+          "time_sec": 360,
+          "label": "High Plank"
+        },
+        {
+          "time_sec": 540,
+          "label": "Split Squat"
+        },
+        {
+          "time_sec": 720,
+          "label": "Bulgarian Split Squat"
+        },
+        {
+          "time_sec": 900,
+          "label": "Bear Crawl"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Push-Up",
+          "time_sec": 28,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Diamond Push-Up",
+          "time_sec": 180,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "High Plank",
+          "time_sec": 360,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Split Squat",
+          "time_sec": 540,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Bulgarian Split Squat",
+          "time_sec": 720,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        }
+      ],
+      "match_highlights": [
+        "Classic calisthenics strength progressions",
+        "Includes wrist-loaded push-ups and split squats"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_038",
+      "youtube_id": "AD7hJ9k4L1z",
+      "title": "20 Min Classic Vinyasa Morning Flow",
+      "channel_id": "UCFKE7WVJfvaHW5q283SxchA",
+      "channel_name": "Yoga With Adriene",
+      "credibility_tier": "A+",
+      "credibility_score": 0.96,
+      "duration_sec": 1215,
+      "duration_min": 20,
+      "start_at_sec": 42,
+      "active_ratio": 0.9,
+      "goals": [
+        "mobility",
+        "strength"
+      ],
+      "equipment": [
+        "mat_only"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "Breath-per-movement flow",
+      "like_to_view_ratio": 0.061,
+      "comment_lexicon_score": 0.94,
+      "intensity_accuracy_pct": 96,
+      "intensity_label": "Moderate",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": false,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Centering"
+        },
+        {
+          "time_sec": 42,
+          "label": "Tabletop"
+        },
+        {
+          "time_sec": 140,
+          "label": "Cat-Cow"
+        },
+        {
+          "time_sec": 260,
+          "label": "Downward Dog"
+        },
+        {
+          "time_sec": 420,
+          "label": "World's Greatest Stretch"
+        },
+        {
+          "time_sec": 620,
+          "label": "Pigeon Pose"
+        },
+        {
+          "time_sec": 840,
+          "label": "Child's Pose"
+        },
+        {
+          "time_sec": 1020,
+          "label": "Savasana"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Tabletop",
+          "time_sec": 42,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Cat-Cow",
+          "time_sec": 140,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Downward Dog",
+          "time_sec": 260,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Pigeon Pose",
+          "time_sec": 620,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Child's Pose",
+          "time_sec": 840,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Traditional Vinyasa flow with breath cues",
+        "Contains downward dogs & kneeling shapes"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "ff_039",
+      "youtube_id": "SY8jK1l5Z2x",
+      "title": "30 Min Dumbbells Upper & Lower Power Circuit",
+      "channel_id": "UCkD3X8pW2mQ4v7R1n9T5b2A",
+      "channel_name": "Sydney Cummings Houdyshell",
+      "credibility_tier": "A",
+      "credibility_score": 0.92,
+      "duration_sec": 1815,
+      "duration_min": 30,
+      "start_at_sec": 185,
+      "active_ratio": 0.69,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "coaching_style": "guided_form",
+      "interval_summary": "45s work / 15s rest",
+      "like_to_view_ratio": 0.036,
+      "comment_lexicon_score": 0.68,
+      "intensity_accuracy_pct": 79,
+      "intensity_label": "Moderate-High",
+      "flags": {
+        "knee_friendly": false,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": false,
+        "beginner_safe": false
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Weekly Check-in & Sponsor"
+        },
+        {
+          "time_sec": 185,
+          "label": "Goblet Squat"
+        },
+        {
+          "time_sec": 360,
+          "label": "Dumbbell Thruster"
+        },
+        {
+          "time_sec": 540,
+          "label": "Renegade Row"
+        },
+        {
+          "time_sec": 720,
+          "label": "Arnold Press"
+        },
+        {
+          "time_sec": 900,
+          "label": "Forward Lunge"
+        },
+        {
+          "time_sec": 1080,
+          "label": "Outro Recap"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Goblet Squat",
+          "time_sec": 185,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Dumbbell Thruster",
+          "time_sec": 360,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Renegade Row",
+          "time_sec": 540,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": true,
+            "beginner_unsafe": true
+          }
+        },
+        {
+          "name": "Forward Lunge",
+          "time_sec": 900,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": true,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "Extended talking intro reduces active ratio",
+        "Compound dumbbell conditioning"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z",
+      "intro_talk_sec": 185
+    },
+    {
+      "id": "ff_040",
+      "youtube_id": "HR9kL2z6X3c",
+      "title": "15 Min Quick Banded Full-Body Wake-Up",
+      "channel_id": "UCsT_9F6Y3wQ9E2Y1oM2wP6A",
+      "channel_name": "Heather Robertson",
+      "credibility_tier": "A",
+      "credibility_score": 0.93,
+      "duration_sec": 900,
+      "duration_min": 15,
+      "start_at_sec": 20,
+      "active_ratio": 0.96,
+      "goals": [
+        "strength",
+        "full_body"
+      ],
+      "equipment": [
+        "resistance_band"
+      ],
+      "coaching_style": "timer_minimal",
+      "interval_summary": "40s work / 20s rest",
+      "like_to_view_ratio": 0.05,
+      "comment_lexicon_score": 0.91,
+      "intensity_accuracy_pct": 93,
+      "intensity_label": "Light-Moderate",
+      "flags": {
+        "knee_friendly": true,
+        "no_jumping": true,
+        "silent_apartment": true,
+        "no_wrist_load": true,
+        "beginner_safe": true
+      },
+      "chapters": [
+        {
+          "time_sec": 0,
+          "label": "Silent Start"
+        },
+        {
+          "time_sec": 20,
+          "label": "Banded Good Morning"
+        },
+        {
+          "time_sec": 110,
+          "label": "Band Pull-Apart"
+        },
+        {
+          "time_sec": 200,
+          "label": "Banded Row"
+        },
+        {
+          "time_sec": 290,
+          "label": "Banded Lateral Walk"
+        },
+        {
+          "time_sec": 380,
+          "label": "Banded Bicep Curl"
+        },
+        {
+          "time_sec": 470,
+          "label": "Banded Overhead Press"
+        },
+        {
+          "time_sec": 560,
+          "label": "Glute Bridge"
+        },
+        {
+          "time_sec": 650,
+          "label": "Standing Calf Raise"
+        },
+        {
+          "time_sec": 740,
+          "label": "Chest Opener"
+        }
+      ],
+      "detected_moves": [
+        {
+          "name": "Banded Good Morning",
+          "time_sec": 20,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Band Pull-Apart",
+          "time_sec": 110,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Row",
+          "time_sec": 200,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Lateral Walk",
+          "time_sec": 290,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Banded Overhead Press",
+          "time_sec": 470,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        },
+        {
+          "name": "Glute Bridge",
+          "time_sec": 560,
+          "source": "chapter",
+          "flags": {
+            "knee_stress": false,
+            "jumping": false,
+            "noisy": false,
+            "wrist_load": false,
+            "beginner_unsafe": false
+          }
+        }
+      ],
+      "match_highlights": [
+        "96% active with zero chatter",
+        "Zero knee, wrist, or jumping stress",
+        "Compact travel-friendly band routine"
+      ],
+      "indexed_at": "2026-12-20T08:00:00Z"
+    }
+  ]
+}
